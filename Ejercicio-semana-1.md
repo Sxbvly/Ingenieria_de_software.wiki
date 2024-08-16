@@ -3,6 +3,7 @@
 _Ejercicio 1_
 ![Área de un terreno](https://github.com/user-attachments/assets/a4f70bbc-7a1f-468a-b147-dfef9353d427)
 
+<pr
 _Ejercicio 2_
 ![Calculadora empresarial](https://github.com/user-attachments/assets/dc5265fc-6d7a-4dfc-8dd5-56ae04d1cf6b)
 
